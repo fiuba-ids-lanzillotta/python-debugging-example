@@ -19,7 +19,6 @@ python-debugging-example/
 │   ├── palindromo.py   + test_palindromo.py
 │   └── stats.py        + test_stats.py
 ├── INSTRUCTOR.md                 # Guion para el profe: que mostrar en cada demo
-├── .vscode/launch.json           # Configuraciones de debug listas para F5
 ├── requirements.txt              # pytest
 └── README.md
 ```
@@ -62,8 +61,9 @@ python demo/02_off_by_one.py
 # ...
 ```
 
-Para debuggearlos: abrir el archivo en VS Code y presionar **F5**. La config
-"Python: Archivo actual" lo levanta con `debugpy`.
+Para debuggearlos: abrir el archivo en VS Code y presionar **F5** → seleccionar
+**"Python Debugger: Debug Python File"**. (Requiere la extension oficial de Python
+de Microsoft.)
 
 ## Ejercicios
 

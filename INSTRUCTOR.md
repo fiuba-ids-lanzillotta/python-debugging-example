@@ -8,11 +8,11 @@
 ### 1. Setup (5 min)
 
 - Abrir el repo en VS Code.
-- Mostrar la sidebar de "Run and Debug".
-- Mostrar el archivo `.vscode/launch.json` y explicar que las configuraciones
-  estan precargadas.
-- Recordar que el shortcut universal es **F5** (run/continue), **F10** (step
-  over), **F11** (step into), **Shift+F11** (step out), **F9** (toggle
+- Mostrar la sidebar de **"Run and Debug"** (icono del bug+play, o `Ctrl+Shift+D`).
+- Para correr un script con debugger: abrir el archivo y presionar **F5** →
+  seleccionar **"Python Debugger: Debug Python File"** la primera vez.
+- Recordar que los shortcuts universales son: **F5** (run/continue), **F10**
+  (step over), **F11** (step into), **Shift+F11** (step out), **F9** (toggle
   breakpoint).
 
 ### 2. Demo 01 — Mutable default argument (5 min)
